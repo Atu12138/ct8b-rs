@@ -1,0 +1,11 @@
+[build]
+target = "thumbv6m-none-eabi"
+
+[target.thumbv6m-none-eabi]
+linker = "rust-lld"
+rustflags = [
+    "-C", "link-arg=-Tlink.ld",
+    "-C", "link-arg=--gc-sections",
+    "-C", "link-arg=-Map=target/ct8b-ui.map",
+    "-C", "panic=abort",
+]

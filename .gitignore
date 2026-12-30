@@ -1,0 +1,8 @@
+/target/
+**/__pycache__/
+*.pyc
+*.o
+*.elf
+*.map
+.DS_Store
+Thumbs.db
